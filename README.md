@@ -1,6 +1,6 @@
 # BizPilot AI
 
-**AI-powered business application connecting Salesforce and Gemini agents.**
+AI-powered business application connecting Salesforce and Gemini agents.
 
 BizPilot AI combines a Flutter frontend with a Firebase Functions and Genkit backend to explore how agentic AI can work with Salesforce data.
 
